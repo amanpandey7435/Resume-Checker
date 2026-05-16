@@ -1,27 +1,55 @@
+
+
 body {
   min-height: 100vh;
   margin: 0;
-  padding: 5rem 1rem;
+  padding: 2rem 1rem;
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   align-items: center;
   background: linear-gradient(135deg, #74ebd5, #9face6);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-.content{
-  display: flex;
-  flex-direction: column;
-  width:90vh;
-  margin: auto;
-}
-.check{
-  width:40vh;
-}
-.container{
-  padding: 3rem;
-  width:50%;
+
+/* Main Card */
+.container {
+  width: 100%;
+  max-width: 700px;   /* controls size on large screens */
+  padding: 2rem;
   background-color: white;
-  display: flex;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
   border-radius: 15px;
+}
+
+/* Content */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Button container */
+.check {
+  width: 100%;
+}
+
+/* Button full width on mobile */
+.check button {
+  width: 100%;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  body {
+    padding: 1rem;
+  }
+
+  .container {
+    padding: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
 }
